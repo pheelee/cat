@@ -1,3 +1,9 @@
+## v0.7.16 (2026-12-03)
+
+### Fix
+
+- **ci**: add corepack installation and enablement since new node lts don't bundle it anymore
+
 ## v0.7.15 (2026-12-03)
 
 ### Fix
