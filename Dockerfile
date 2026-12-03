@@ -2,8 +2,9 @@ FROM node:lts-alpine AS frontend
 ARG BUILD_VERSION=dev
 WORKDIR /app
 COPY ./frontend /app
+RUN npm install -g corepack@latest --force \
+    && corepack enable
 RUN echo VITE_APP_VERSION=$BUILD_VERSION > .env; \
-    corepack enable; \
     yarn install; \
     yarn build
 
