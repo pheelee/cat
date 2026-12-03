@@ -1,3 +1,9 @@
+## v0.7.15 (2026-12-03)
+
+### Fix
+
+- **deps**: update github.com/elimity-com/scim digest to 5fffe91 (#256)
+
 ## v0.7.14 (2026-11-11)
 
 ### Fix
