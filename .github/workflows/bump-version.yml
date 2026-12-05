@@ -1,0 +1,40 @@
+name: bump version and draft release
+
+on:
+  workflow_dispatch:
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Create bump and changelog
+        id: cz
+        uses: commitizen-tools/commitizen-action@master
+        with:
+          push: true
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Print version
+        run: echo "Bumped to version ${{ steps.cz.outputs.version }}"
+
+      - name: Extract release notes from changelog
+        run: awk '/^## /{n++} n==1; n==2{exit}' CHANGELOG.md > /tmp/release-notes.md
+
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v${{ steps.cz.outputs.version }}"
+          gh release create "$TAG" \
+            --draft \
+            --title "$TAG" \
+            --notes-file /tmp/release-notes.md \
+            --target main
