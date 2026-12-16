@@ -19,6 +19,8 @@ github.com/elimity-com/scim v0.0.0-20260728105928-2641426a1539 h1:xZWHbTeRWqbowy
 github.com/elimity-com/scim v0.0.0-20260728105928-2641426a1539/go.mod h1:dpiTnMjNr1HGBYKa+Rm6nljbWfApPKBFLIdOdK8fXnE=
 github.com/elimity-com/scim v0.0.0-20261113092633-5fffe914c211 h1:OgMK4yR0kLeklASUsgFhJdZ0pRBYk5sUFo2KBcvnqyo=
 github.com/elimity-com/scim v0.0.0-20261113092633-5fffe914c211/go.mod h1:dpiTnMjNr1HGBYKa+Rm6nljbWfApPKBFLIdOdK8fXnE=
+github.com/elimity-com/scim v0.0.0-20261209071753-8fd06e39fd23 h1:v4xGjOYUNFBrwVh2lLY5KZkM9E3uGchDlzGIZkUYP40=
+github.com/elimity-com/scim v0.0.0-20261209071753-8fd06e39fd23/go.mod h1:dpiTnMjNr1HGBYKa+Rm6nljbWfApPKBFLIdOdK8fXnE=
 github.com/go-chi/chi/v5 v5.5.0 h1:xdKQ1dJmVJsmgahrXSKhUx8NyVPzpwdlyrrQFpMPJgg=
 github.com/go-chi/chi/v5 v5.5.0/go.mod h1:d1IG7GtKPSjPyBP365PH8sAGVHk3qfB/IhjFNRH1wWM=
 github.com/go-jose/go-jose/v4 v4.1.9 h1:pKfeQkig1NmgK4hJrZYXLEYURXfoJB61Larw0uIW4gY=
